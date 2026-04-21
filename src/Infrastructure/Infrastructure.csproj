@@ -18,6 +18,7 @@
 		<ProjectReference Include="..\ApplicationCore\ApplicationCore.csproj" />
 	</ItemGroup>
 	<ItemGroup>
+  	<PackageReference Include="System.Security.Cryptography.Xml" Version="4.7.1" />
 		<Folder Include="Data\Migrations\" />
 	</ItemGroup>
 </Project>
